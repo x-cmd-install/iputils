@@ -1,3 +1,19 @@
+- repo: raspbian_testing
+  subrepo: main
+  srcname: iputils
+  binnames:
+    - iputils-ping
+    - iputils-tracepath
+    - iputils-arping
+    - iputils-clockdiff
+  visiblename: iputils
+  version: "20250605"
+  origversion: 3:20250605-1
+  status: newest
+  maintainers:
+    - noahm@debian.org
+  categories:
+    - net
 - repo: manjaro_testing
   subrepo: core
   srcname: iputils
@@ -22,6 +38,16 @@
   licenses:
     - BSD-3-Clause
     - GPL-2.0-or-later
+- repo: crux_38
+  subrepo: opt
+  srcname: iputils
+  visiblename: iputils
+  version: "20250605"
+  origversion: null
+  status: newest
+  summary: Basic networking utilities
+  maintainers:
+    - core-ports@crux.nu
 - repo: aerynos
   srcname: iputils
   visiblename: iputils
@@ -335,15 +361,6 @@
   licenses:
     - BSD-3-Clause
     - GPL-2.0-or-later
-- repo: chromebrew
-  srcname: iputils
-  visiblename: iputils
-  version: "20250605"
-  origversion: null
-  status: newest
-  summary: A set of small useful utilities for Linux networking.
-  licenses:
-    - GPL-2, BSD-3
 - repo: chimera
   subrepo: main
   srcname: iputils
@@ -377,16 +394,15 @@
   summary: Useful utilities for Linux networking (manual pages)
   licenses:
     - BSD-3-Clause AND GPL-2.0-or-later
-- repo: crux_38
-  subrepo: opt
+- repo: chromebrew
   srcname: iputils
   visiblename: iputils
   version: "20250605"
   origversion: null
   status: newest
-  summary: Basic networking utilities
-  maintainers:
-    - core-ports@crux.nu
+  summary: A set of small useful utilities for Linux networking.
+  licenses:
+    - GPL-2, BSD-3
 - repo: debian_14
   subrepo: forky/main
   srcname: iputils
@@ -531,18 +547,6 @@
     - BSD-4-Clause-UC AND GPL-2.0-or-later
   categories:
     - Unspecified
-- repo: manjaro_stable
-  subrepo: core
-  srcname: iputils
-  binname: iputils
-  visiblename: iputils
-  version: "20250605"
-  origversion: 20250605-1
-  status: newest
-  summary: Network monitoring tools, including ping
-  licenses:
-    - BSD-3-Clause
-    - GPL-2.0-or-later
 - repo: fedora_rawhide
   subrepo: development
   srcname: iputils
@@ -570,6 +574,14 @@
     - BSD arping? ( GPL-2+ ) clockdiff? ( BSD ) tracepath? ( GPL-2+ )
   categories:
     - net-misc
+- repo: distri
+  srcname: iputils
+  binname: iputils
+  visiblename: iputils
+  version: "20190709"
+  origversion: 20190709-7
+  status: outdated
+  vulnerable: true
 - repo: gentoo
   srcname: net-misc/iputils
   visiblename: net-misc/iputils
@@ -755,6 +767,18 @@
     - BSD
   categories:
     - System/Base
+- repo: manjaro_stable
+  subrepo: core
+  srcname: iputils
+  binname: iputils
+  visiblename: iputils
+  version: "20250605"
+  origversion: 20250605-1
+  status: newest
+  summary: Network monitoring tools, including ping
+  licenses:
+    - BSD-3-Clause
+    - GPL-2.0-or-later
 - repo: nix_stable_25_05
   srcname: iputils
   visiblename: iputils
@@ -780,18 +804,40 @@
     - GPL-2.0-or-later
     - BSD-3-Clause
 - repo: nix_stable_26_05
-  srcname: iputils
+  srcname: unixtools.ping
   visiblename: iputils
   version: "20250605"
   origversion: null
   status: newest
-  summary: Set of small useful utilities for Linux networking
   maintainers:
-    - nix@mdaniels.me
-  licenses:
-    - GPL-2.0-or-later
-    - BSD-3-Clause
+    - fallback-mnt-nix@repology
+  categories:
+    - unixtools
 - repo: nix_stable_26_05
+  srcname: iputils
+  visiblename: iputils
+  version: "20250605"
+  origversion: null
+  status: newest
+  summary: Set of small useful utilities for Linux networking
+  maintainers:
+    - nix@mdaniels.me
+  licenses:
+    - GPL-2.0-or-later
+    - BSD-3-Clause
+- repo: nix_stable_26_11
+  srcname: iputils
+  visiblename: iputils
+  version: "20250605"
+  origversion: null
+  status: newest
+  summary: Set of small useful utilities for Linux networking
+  maintainers:
+    - nix@mdaniels.me
+  licenses:
+    - GPL-2.0-or-later
+    - BSD-3-Clause
+- repo: nix_stable_26_11
   srcname: unixtools.ping
   visiblename: iputils
   version: "20250605"
@@ -799,6 +845,22 @@
   status: newest
   maintainers:
     - fallback-mnt-nix@repology
+  licenses:
+    - GPL-2.0-or-later
+    - BSD-3-Clause
+  categories:
+    - unixtools
+- repo: nix_unstable
+  srcname: unixtools.ping
+  visiblename: iputils
+  version: "20250605"
+  origversion: null
+  status: newest
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - GPL-2.0-or-later
+    - BSD-3-Clause
   categories:
     - unixtools
 - repo: nix_unstable
@@ -813,19 +875,6 @@
   licenses:
     - GPL-2.0-or-later
     - BSD-3-Clause
-- repo: nix_unstable
-  srcname: unixtools.ping
-  visiblename: iputils
-  version: "20250605"
-  origversion: null
-  status: newest
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - GPL-2.0-or-later
-    - BSD-3-Clause
-  categories:
-    - unixtools
 - repo: openkylin_3_0
   subrepo: huanghe/main
   srcname: iputils
@@ -922,50 +971,12 @@
     - BSD-3-Clause AND GPL-2.0-or-later
   categories:
     - Productivity/Networking/Other
-- repo: parabola
-  subrepo: core
-  srcname: iputils
-  binname: iputils
-  visiblename: iputils
-  version: "20250605"
-  origversion: 20250605-1
-  status: newest
-  summary: Network monitoring tools, including ping
-  licenses:
-    - BSD-3-Clause
-    - GPL-2.0-or-later
 - repo: pld
   srcname: iputils
   visiblename: iputils
   version: "20250605"
   origversion: 20250605-2
   status: newest
-- repo: pclinuxos
-  srcname: iputils
-  visiblename: iputils
-  version: "20101006"
-  origversion: 20101006-1pclos2011
-  status: outdated
-  summary: Network monitoring tools including ping
-  categories:
-    - System/Base
-  vulnerable: true
-- repo: raspbian_testing
-  subrepo: main
-  srcname: iputils
-  binnames:
-    - iputils-ping
-    - iputils-tracepath
-    - iputils-arping
-    - iputils-clockdiff
-  visiblename: iputils
-  version: "20250605"
-  origversion: 3:20250605-1
-  status: newest
-  maintainers:
-    - noahm@debian.org
-  categories:
-    - net
 - repo: rosa_13
   subrepo: main/release
   srcname: iputils
@@ -1148,19 +1159,6 @@
   origversion: null
   status: newest
   summary: collection of network software (arping, clockdiff, ping, tracepath)
-- repo: eurolinux_8
-  subrepo: baseos
-  srcname: iputils
-  visiblename: iputils
-  version: "20180629"
-  origversion: 20180629-9.el8
-  status: outdated
-  summary: Network monitoring tools including ping
-  licenses:
-    - BSD and GPLv2+
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
 - repo: eurolinux_9
   subrepo: baseos
   srcname: iputils
@@ -1172,6 +1170,50 @@
   visiblename: iputils
   version: "20210202"
   origversion: 20210202-7.el9
+  status: outdated
+  summary: Network monitoring tools including ping
+  licenses:
+    - BSD and GPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: apertis_v2026
+  subrepo: v2026/development
+  srcname: iputils
+  binnames:
+    - iputils-ping
+    - iputils-tracepath
+    - iputils-arping
+    - iputils-clockdiff
+  visiblename: iputils
+  version: "20240905"
+  origversion: 3:20240905-3+apertis0
+  status: outdated
+  maintainers:
+    - noahm@debian.org
+  vulnerable: true
+- repo: crux_37
+  subrepo: opt
+  srcname: iputils
+  visiblename: iputils
+  version: "20240905"
+  origversion: null
+  status: outdated
+  summary: Basic networking utilities
+  maintainers:
+    - core-ports@crux.nu
+  vulnerable: true
+- repo: eurolinux_9
+  subrepo: baseos
+  srcname: iputils
+  binnames:
+    - iputils
+    - iputils-ninfod
+    - iputils-debuginfo
+    - iputils-debugsource
+  visiblename: iputils
+  version: "20210202"
+  origversion: 20210202-8.el9_1.1
   status: outdated
   summary: Network monitoring tools including ping
   licenses:
@@ -1235,6 +1277,24 @@
   licenses:
     - BSD-3-Clause AND GPL-2.0-or-later
   vulnerable: true
+- repo: eurolinux_9
+  subrepo: baseos
+  srcname: iputils
+  binnames:
+    - iputils
+    - iputils-ninfod
+    - iputils-debuginfo
+    - iputils-debugsource
+  visiblename: iputils
+  version: "20210202"
+  origversion: 20210202-9.el9
+  status: outdated
+  summary: Network monitoring tools including ping
+  licenses:
+    - BSD and GPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
 - repo: adelie_current
   subrepo: user
   srcname: iputils
@@ -1284,20 +1344,6 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: alpine_3_17
-  subrepo: main
-  srcname: iputils
-  binname: iputils
-  visiblename: iputils
-  version: "20211215"
-  origversion: 20211215-r0
-  status: outdated
-  summary: IP Configuration Utilities (and Ping)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-3-Clause AND GPL-2.0-or-later AND MIT
-  vulnerable: true
 - repo: alpine_3_18
   subrepo: main
   srcname: iputils
@@ -1563,6 +1609,23 @@
     - ncopa@alpinelinux.org
   licenses:
     - BSD-3-Clause AND GPL-2.0-or-later
+  vulnerable: true
+- repo: openkylin_2_0
+  subrepo: nile/main
+  srcname: iputils
+  binnames:
+    - iputils-ping
+    - iputils-tracepath
+    - iputils-arping
+    - iputils-clockdiff
+  visiblename: iputils
+  version: "20240117"
+  origversion: 3:20240117-ok1.0
+  status: outdated
+  maintainers:
+    - noahm@debian.org
+  categories:
+    - net
   vulnerable: true
 - repo: alpine_3_21
   subrepo: main
@@ -1750,21 +1813,6 @@
   visiblename: iputils
   version: "20221126"
   origversion: 3:20221126-1+deb12u1+apertis0
-  status: outdated
-  maintainers:
-    - noahm@debian.org
-  vulnerable: true
-- repo: apertis_v2026
-  subrepo: v2026/development
-  srcname: iputils
-  binnames:
-    - iputils-ping
-    - iputils-tracepath
-    - iputils-arping
-    - iputils-clockdiff
-  visiblename: iputils
-  version: "20240905"
-  origversion: 3:20240905-3+apertis0
   status: outdated
   maintainers:
     - noahm@debian.org
@@ -2082,17 +2130,6 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: crux_37
-  subrepo: opt
-  srcname: iputils
-  visiblename: iputils
-  version: "20240905"
-  origversion: null
-  status: outdated
-  summary: Basic networking utilities
-  maintainers:
-    - core-ports@crux.nu
-  vulnerable: true
 - repo: debian_11
   subrepo: bullseye/main
   srcname: iputils
@@ -2145,23 +2182,6 @@
     - net
   vulnerable: true
 - repo: deepin_23
-  subrepo: community
-  srcname: iputils
-  binnames:
-    - iputils-ping
-    - iputils-tracepath
-    - iputils-arping
-    - iputils-clockdiff
-  visiblename: iputils
-  version: "20240117"
-  origversion: 3:20240117-1
-  status: outdated
-  maintainers:
-    - noahm@debian.org
-  categories:
-    - net
-  vulnerable: true
-- repo: deepin_23
   subrepo: main
   srcname: iputils
   binnames:
@@ -2172,6 +2192,23 @@
   visiblename: iputils
   version: "20240117"
   origversion: 3:20240117-1deepin1
+  status: outdated
+  maintainers:
+    - noahm@debian.org
+  categories:
+    - net
+  vulnerable: true
+- repo: deepin_23
+  subrepo: community
+  srcname: iputils
+  binnames:
+    - iputils-ping
+    - iputils-tracepath
+    - iputils-arping
+    - iputils-clockdiff
+  visiblename: iputils
+  version: "20240117"
+  origversion: 3:20240117-1
   status: outdated
   maintainers:
     - noahm@debian.org
@@ -2212,14 +2249,6 @@
   categories:
     - net
   vulnerable: true
-- repo: distri
-  srcname: iputils
-  binname: iputils
-  visiblename: iputils
-  version: "20190709"
-  origversion: 20190709-7
-  status: outdated
-  vulnerable: true
 - repo: eurolinux_8
   subrepo: baseos
   srcname: iputils
@@ -2259,58 +2288,18 @@
   categories:
     - System Environment/Daemons
   vulnerable: true
-- repo: eurolinux_9
+- repo: eurolinux_8
   subrepo: baseos
   srcname: iputils
-  binnames:
-    - iputils
-    - iputils-ninfod
-    - iputils-debuginfo
-    - iputils-debugsource
   visiblename: iputils
-  version: "20210202"
-  origversion: 20210202-8.el9_1.1
+  version: "20180629"
+  origversion: 20180629-9.el8
   status: outdated
   summary: Network monitoring tools including ping
   licenses:
     - BSD and GPLv2+
   categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_9
-  subrepo: baseos
-  srcname: iputils
-  binnames:
-    - iputils
-    - iputils-ninfod
-    - iputils-debuginfo
-    - iputils-debugsource
-  visiblename: iputils
-  version: "20210202"
-  origversion: 20210202-9.el9
-  status: outdated
-  summary: Network monitoring tools including ping
-  licenses:
-    - BSD and GPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: fedora_39
-  subrepo: release
-  srcname: iputils
-  binnames:
-    - iputils
-    - iputils-debuginfo
-    - iputils-debugsource
-  visiblename: iputils
-  version: "20221126"
-  origversion: 20221126-4.fc39
-  status: outdated
-  summary: Network monitoring tools including ping
-  licenses:
-    - BSD-4-Clause-UC AND GPL-2.0-or-later
-  categories:
-    - Unspecified
+    - System Environment/Daemons
   vulnerable: true
 - repo: fedora_40
   subrepo: release
@@ -2441,6 +2430,23 @@
     - GPL-2.0-or-later
     - BSD-3-Clause
   vulnerable: true
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: iputils
+  binnames:
+    - iputils-ping
+    - iputils-tracepath
+    - iputils-arping
+    - iputils-clockdiff
+  visiblename: iputils
+  version: "20221126"
+  origversion: 3:20221126-1+deb12u1
+  status: outdated
+  maintainers:
+    - noahm@debian.org
+  categories:
+    - net
+  vulnerable: true
 - repo: nix_stable_24_11
   srcname: iputils
   visiblename: iputils
@@ -2471,24 +2477,6 @@
   visiblename: iputils
   version: "20190709"
   origversion: 20190709-9.oe2003sp4
-  status: outdated
-  summary: Network monitoring tools including ping
-  licenses:
-    - BSD and GPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: openeuler_22_03_lts_sp1
-  srcname: iputils
-  binnames:
-    - iputils
-    - iputils-help
-    - iputils-ninfod
-    - iputils-debuginfo
-    - iputils-debugsource
-  visiblename: iputils
-  version: "20210722"
-  origversion: 20210722-7.oe2203sp1
   status: outdated
   summary: Network monitoring tools including ping
   licenses:
@@ -2530,14 +2518,14 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: pureos_landing
-  subrepo: landing/main
+- repo: raspbian_stable
+  subrepo: main
   srcname: iputils
   binnames:
-    - iputils-arping
-    - iputils-clockdiff
     - iputils-ping
     - iputils-tracepath
+    - iputils-arping
+    - iputils-clockdiff
   visiblename: iputils
   version: "20240905"
   origversion: 3:20240905-3
@@ -2626,23 +2614,6 @@
   visiblename: iputils
   version: "20190709"
   origversion: 3:20190709-ok1
-  status: outdated
-  maintainers:
-    - noahm@debian.org
-  categories:
-    - net
-  vulnerable: true
-- repo: openkylin_2_0
-  subrepo: nile/main
-  srcname: iputils
-  binnames:
-    - iputils-ping
-    - iputils-tracepath
-    - iputils-arping
-    - iputils-clockdiff
-  visiblename: iputils
-  version: "20240117"
-  origversion: 3:20240117-ok1.0
   status: outdated
   maintainers:
     - noahm@debian.org
@@ -2983,7 +2954,7 @@
     - net
   vulnerable: true
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: iputils
   binnames:
     - iputils-ping
@@ -3000,7 +2971,7 @@
     - net
   vulnerable: true
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: iputils
   binnames:
     - iputils-ping
@@ -3015,6 +2986,16 @@
     - noahm@debian.org
   categories:
     - net
+  vulnerable: true
+- repo: pclinuxos
+  srcname: iputils
+  visiblename: iputils
+  version: "20101006"
+  origversion: 20101006-1pclos2011
+  status: outdated
+  summary: Network monitoring tools including ping
+  categories:
+    - System/Base
   vulnerable: true
 - repo: pisi_main
   subrepo: main
@@ -3057,31 +3038,14 @@
   categories:
     - net
   vulnerable: true
-- repo: raspbian_oldstable
-  subrepo: main
+- repo: pureos_landing
+  subrepo: landing/main
   srcname: iputils
   binnames:
-    - iputils-ping
-    - iputils-tracepath
     - iputils-arping
     - iputils-clockdiff
-  visiblename: iputils
-  version: "20221126"
-  origversion: 3:20221126-1+deb12u1
-  status: outdated
-  maintainers:
-    - noahm@debian.org
-  categories:
-    - net
-  vulnerable: true
-- repo: raspbian_stable
-  subrepo: main
-  srcname: iputils
-  binnames:
     - iputils-ping
     - iputils-tracepath
-    - iputils-arping
-    - iputils-clockdiff
   visiblename: iputils
   version: "20240905"
   origversion: 3:20240905-3
@@ -3173,23 +3137,6 @@
   maintainers:
     - volkerdi@slackware.com
   vulnerable: true
-- repo: ubuntu_25_04
-  subrepo: plucky-updates/main
-  srcname: iputils
-  binnames:
-    - iputils-ping
-    - iputils-tracepath
-    - iputils-arping
-    - iputils-clockdiff
-  visiblename: iputils
-  version: "20240905"
-  origversion: 3:20240905-1ubuntu1.1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - net
-  vulnerable: true
 - repo: ubi_8
   subrepo: baseos
   srcname: iputils
@@ -3204,23 +3151,6 @@
     - System Environment/Daemons
   vulnerable: true
 - repo: ubuntu_14_04
-  subrepo: trusty-updates/main
-  srcname: iputils
-  binnames:
-    - iputils-ping
-    - iputils-tracepath
-    - iputils-arping
-    - iputils-clockdiff
-  visiblename: iputils
-  version: "20121221"
-  origversion: 3:20121221-4ubuntu1.1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - net
-  vulnerable: true
-- repo: ubuntu_14_04
   subrepo: trusty/main
   srcname: iputils
   binnames:
@@ -3231,6 +3161,23 @@
   visiblename: iputils
   version: "20121221"
   origversion: 3:20121221-4ubuntu1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - net
+  vulnerable: true
+- repo: ubuntu_14_04
+  subrepo: trusty-updates/main
+  srcname: iputils
+  binnames:
+    - iputils-ping
+    - iputils-tracepath
+    - iputils-arping
+    - iputils-clockdiff
+  visiblename: iputils
+  version: "20121221"
+  origversion: 3:20121221-4ubuntu1.1
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -3289,23 +3236,6 @@
     - net
   vulnerable: true
 - repo: ubuntu_20_04
-  subrepo: focal-updates/main
-  srcname: iputils
-  binnames:
-    - iputils-ping
-    - iputils-tracepath
-    - iputils-arping
-    - iputils-clockdiff
-  visiblename: iputils
-  version: "20190709"
-  origversion: 3:20190709-3ubuntu1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - net
-  vulnerable: true
-- repo: ubuntu_20_04
   subrepo: focal/main
   srcname: iputils
   binnames:
@@ -3319,6 +3249,23 @@
   status: outdated
   maintainers:
     - noahm@debian.org
+  categories:
+    - net
+  vulnerable: true
+- repo: ubuntu_20_04
+  subrepo: focal-updates/main
+  srcname: iputils
+  binnames:
+    - iputils-ping
+    - iputils-tracepath
+    - iputils-arping
+    - iputils-clockdiff
+  visiblename: iputils
+  version: "20190709"
+  origversion: 3:20190709-3ubuntu1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
   categories:
     - net
   vulnerable: true
@@ -3357,6 +3304,23 @@
     - net
   vulnerable: true
 - repo: ubuntu_24_04
+  subrepo: noble-updates/main
+  srcname: iputils
+  binnames:
+    - iputils-ping
+    - iputils-tracepath
+    - iputils-arping
+    - iputils-clockdiff
+  visiblename: iputils
+  version: "20240117"
+  origversion: 3:20240117-1ubuntu0.1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - net
+  vulnerable: true
+- repo: ubuntu_24_04
   subrepo: noble/main
   srcname: iputils
   binnames:
@@ -3373,8 +3337,8 @@
   categories:
     - net
   vulnerable: true
-- repo: ubuntu_24_04
-  subrepo: noble-updates/main
+- repo: ubuntu_25_04
+  subrepo: plucky-updates/main
   srcname: iputils
   binnames:
     - iputils-ping
@@ -3382,8 +3346,8 @@
     - iputils-arping
     - iputils-clockdiff
   visiblename: iputils
-  version: "20240117"
-  origversion: 3:20240117-1ubuntu0.1
+  version: "20240905"
+  origversion: 3:20240905-1ubuntu1.1
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
