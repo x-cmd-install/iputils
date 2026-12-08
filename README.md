@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `20250605` (2025-06-05)
-- **Last commit**: 2026-11-06
+- **Last commit**: 2026-12-07
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 738 · **Forks**: 291 · **Open issues**: 237 · **Contributors**: 137
+- **Stars**: 738 · **Forks**: 291 · **Open issues**: 237 · **Contributors**: 139
 
 ## Totals (cumulative)
 
-- **Releases**: 17 · **Merged PRs**: 120 · **Open PRs**: 31 · **Closed issues**: 175 · **Open issues**: 62 · **Commits**: 1407
+- **Releases**: 17 · **Merged PRs**: 120 · **Open PRs**: 30 · **Closed issues**: 175 · **Open issues**: 62 · **Commits**: 1411
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 1 | 0 | 0 | 1 |
-| last60d | 2026-10-07 | 0 | 0 | 9 | 0 | 1 | 3 |
-| 90d | 2026-09-07 | 0 | 0 | 12 | 1 | 1 | 6 |
-| last180d | 2026-06-09 | 0 | 1 | 12 | 1 | 4 | 32 |
-| 360d | 2025-12-11 | 0 | 1 | 16 | 1 | 6 | 50 |
-| last720d | 2024-12-16 | 2 | 6 | 19 | 7 | 16 | 111 |
+| 30d | 2026-11-08 | 0 | 0 | 1 | 0 | 0 | 4 |
+| last60d | 2026-10-09 | 0 | 0 | 8 | 0 | 1 | 6 |
+| 90d | 2026-09-09 | 0 | 0 | 11 | 1 | 1 | 8 |
+| last180d | 2026-06-11 | 0 | 1 | 11 | 1 | 4 | 36 |
+| 360d | 2025-12-13 | 0 | 1 | 15 | 1 | 6 | 54 |
+| last720d | 2024-12-18 | 2 | 6 | 18 | 7 | 16 | 115 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for iputils lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:49:26Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:34:42Z._
