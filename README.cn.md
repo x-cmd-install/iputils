@@ -51,18 +51,18 @@ x install iputils
 
 ## 累计统计
 
-- **发布数**: 17 · **已合并 PR**: 120 · **开放 PR**: 29 · **已关闭 issue**: 175 · **开放 issue**: 62 · **提交数**: 1411
+- **发布数**: 17 · **已合并 PR**: 120 · **开放 PR**: 30 · **已关闭 issue**: 175 · **开放 issue**: 62 · **提交数**: 1411
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 1 | 0 | 0 | 4 |
-| last60d | 2026-10-12 | 0 | 0 | 8 | 0 | 1 | 6 |
-| 90d | 2026-09-12 | 0 | 0 | 8 | 0 | 1 | 8 |
-| last180d | 2026-06-14 | 0 | 1 | 11 | 1 | 4 | 36 |
-| 360d | 2025-12-16 | 0 | 1 | 15 | 1 | 6 | 54 |
-| last720d | 2024-12-21 | 2 | 6 | 18 | 7 | 15 | 115 |
+| 30d | 2026-11-12 | 0 | 0 | 1 | 0 | 0 | 4 |
+| last60d | 2026-10-13 | 0 | 0 | 9 | 0 | 1 | 6 |
+| 90d | 2026-09-13 | 0 | 0 | 9 | 0 | 1 | 8 |
+| last180d | 2026-06-15 | 0 | 1 | 12 | 1 | 4 | 36 |
+| 360d | 2025-12-17 | 0 | 1 | 16 | 1 | 6 | 54 |
+| last720d | 2024-12-22 | 2 | 6 | 19 | 7 | 15 | 115 |
 
 ## Release 资产
 
@@ -76,6 +76,25 @@ x install iputils
 | [iputils-20250605.zip.asc](https://github.com/iputils/iputils/releases/download/20250605/iputils-20250605.zip.asc) | 833 B | `other` |
 | [sha256sums.asc](https://github.com/iputils/iputils/releases/download/20250605/sha256sums.asc) | 1.1 KiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/iputils) 上共有 **243** 个发行版报告此项目。**90** 个 ✅ 已是最新上游版本，**137** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `20250605` | ✅ latest |
+| Debian 14 | `20250605` | ✅ latest |
+| Debian 13 | `20240905` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `20250605` | ✅ latest |
+| Ubuntu 24.04 LTS | `20240117` | ⚠️ outdated |
+| Arch | `20250605` | ✅ latest |
+| Homebrew | `HEAD` | 🔄 rolling |
+| Fedora rawhide | `20250605` | ✅ latest |
+| Nix unstable | `20250605` | ✅ latest |
+| Void | `20250605` | ✅ latest |
+| Alpine edge | `20250605` | ✅ latest |
+| openSUSE Tumbleweed | `20250605` | ✅ latest |
+
 ## 改进这些数据
 
 iputils 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `iputils` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -85,4 +104,4 @@ iputils 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261211.yml` · 2026-12-11T15:47:03Z._
+_数据快照: `data/card/261212.yml` · 2026-12-12T15:03:20Z._
