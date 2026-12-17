@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 1 | 0 | 0 | 4 |
-| last60d | 2026-10-17 | 0 | 0 | 9 | 0 | 1 | 5 |
-| 90d | 2026-09-17 | 0 | 0 | 9 | 0 | 1 | 8 |
-| last180d | 2026-06-19 | 0 | 1 | 12 | 1 | 4 | 35 |
-| 360d | 2025-12-21 | 0 | 1 | 16 | 1 | 6 | 54 |
-| last720d | 2024-12-26 | 2 | 6 | 19 | 7 | 15 | 115 |
+| 30d | 2026-11-17 | 0 | 0 | 1 | 0 | 0 | 4 |
+| last60d | 2026-10-18 | 0 | 0 | 2 | 0 | 1 | 5 |
+| 90d | 2026-09-18 | 0 | 0 | 9 | 0 | 1 | 8 |
+| last180d | 2026-06-20 | 0 | 1 | 12 | 1 | 4 | 35 |
+| 360d | 2025-12-22 | 0 | 1 | 16 | 1 | 6 | 54 |
+| last720d | 2024-12-27 | 2 | 6 | 19 | 7 | 15 | 115 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for iputils lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:16:52Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T09:47:43Z._
