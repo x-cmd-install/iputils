@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 0 | 1 | 0 | 0 | 2 |
-| last60d | 2026-10-21 | 0 | 0 | 2 | 0 | 1 | 5 |
-| 90d | 2026-09-21 | 0 | 0 | 9 | 0 | 1 | 7 |
-| last180d | 2026-06-23 | 0 | 1 | 12 | 1 | 4 | 35 |
-| 360d | 2025-12-25 | 0 | 1 | 16 | 1 | 6 | 54 |
-| last720d | 2024-12-30 | 2 | 6 | 19 | 7 | 15 | 115 |
+| 30d | 2026-11-21 | 0 | 0 | 1 | 0 | 0 | 2 |
+| last60d | 2026-10-22 | 0 | 0 | 2 | 0 | 1 | 5 |
+| 90d | 2026-09-22 | 0 | 0 | 9 | 0 | 1 | 7 |
+| last180d | 2026-06-24 | 0 | 1 | 12 | 1 | 4 | 35 |
+| 360d | 2025-12-26 | 0 | 1 | 16 | 1 | 6 | 54 |
+| last720d | 2024-12-31 | 2 | 6 | 19 | 7 | 15 | 115 |
 
 ## Release assets
 
@@ -76,25 +76,6 @@ Lowest-scoring checks:
 | [iputils-20250605.zip.asc](https://github.com/iputils/iputils/releases/download/20250605/iputils-20250605.zip.asc) | 833 B | `other` |
 | [sha256sums.asc](https://github.com/iputils/iputils/releases/download/20250605/sha256sums.asc) | 1.1 KiB | `other` |
 
-## Distribution status
-
-Reported by **243** distros on [repology.org](https://repology.org/project/iputils). **90** are ✅ on the latest upstream release, **137** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `20250605` | ✅ latest |
-| Debian 14 | `20250605` | ✅ latest |
-| Debian 13 | `20240905` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `20250605` | ✅ latest |
-| Ubuntu 24.04 LTS | `20240117` | ⚠️ outdated |
-| Arch | `20250605` | ✅ latest |
-| Homebrew | `20250605` | ✅ latest |
-| Fedora rawhide | `20250605` | ✅ latest |
-| Nix unstable | `20250605` | ✅ latest |
-| Void | `20250605` | ✅ latest |
-| Alpine edge | `20250605` | ✅ latest |
-| openSUSE Tumbleweed | `20250605` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for iputils lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `iputils` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -104,4 +85,4 @@ Install metadata for iputils lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:17:28Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:54:03Z._
