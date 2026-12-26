@@ -1,13 +1,19 @@
-- repo: nix_stable_26_05
-  srcname: unixtools.ping
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: iputils
+  binnames:
+    - iputils-ping
+    - iputils-tracepath
+    - iputils-arping
+    - iputils-clockdiff
   visiblename: iputils
   version: "20250605"
-  origversion: null
+  origversion: 3:20250605-1
   status: newest
   maintainers:
-    - fallback-mnt-nix@repology
+    - noahm@debian.org
   categories:
-    - unixtools
+    - net
 - repo: aerynos
   srcname: iputils
   visiblename: iputils
@@ -19,32 +25,18 @@
     - GPL-2.0-or-later
     - BSD-3-Clause
     - Rdisc
-- repo: aur
-  srcname: iputils-git
-  binname: iputils-git
-  visiblename: iputils-git
-  version: 20240117.r11.g3400f3a
-  origversion: 20240117.r11.g3400f3a-1
-  status: rolling
-  summary: Network monitoring tools, including ping
-  maintainers:
-    - chocobo1@aur
-  licenses:
-    - BSD-3-Clause
-    - GPL-2.0-or-later
-- repo: alpine_3_25
-  subrepo: main
-  srcname: iputils
+- repo: aosc
+  srcname: app-utils/iputils
   binname: iputils
   visiblename: iputils
   version: "20250605"
-  origversion: 20250605-r2
+  origversion: null
   status: newest
-  summary: IP Configuration Utilities
+  summary: Set of utilities for Linux networking
   maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-3-Clause AND GPL-2.0-or-later
+    - fallback-mnt-aosc@repology
+  categories:
+    - utils
 - repo: alpine_3_23
   subrepo: main
   srcname: iputils
@@ -184,6 +176,19 @@
   origversion: 20250605-r2
   status: newest
   summary: IP Configuration Utilities (tracepath utility)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-3-Clause AND GPL-2.0-or-later
+- repo: alpine_3_25
+  subrepo: main
+  srcname: iputils
+  binname: iputils
+  visiblename: iputils
+  version: "20250605"
+  origversion: 20250605-r2
+  status: newest
+  summary: IP Configuration Utilities
   maintainers:
     - ncopa@alpinelinux.org
   licenses:
@@ -363,18 +368,6 @@
     - BSD-3-Clause and GPL-2.0+
   categories:
     - Networking/Other
-- repo: aosc
-  srcname: app-utils/iputils
-  binname: iputils
-  visiblename: iputils
-  version: "20250605"
-  origversion: null
-  status: newest
-  summary: Set of utilities for Linux networking
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - utils
 - repo: arch
   subrepo: core
   srcname: iputils
@@ -384,6 +377,19 @@
   origversion: 20250605-1
   status: newest
   summary: Network monitoring tools, including ping
+  licenses:
+    - BSD-3-Clause
+    - GPL-2.0-or-later
+- repo: aur
+  srcname: iputils-git
+  binname: iputils-git
+  visiblename: iputils-git
+  version: 20240117.r11.g3400f3a
+  origversion: 20240117.r11.g3400f3a-1
+  status: rolling
+  summary: Network monitoring tools, including ping
+  maintainers:
+    - chocobo1@aur
   licenses:
     - BSD-3-Clause
     - GPL-2.0-or-later
@@ -497,22 +503,6 @@
   status: newest
   maintainers:
     - noahm@debian.org
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: iputils
-  binnames:
-    - iputils-ping
-    - iputils-tracepath
-    - iputils-arping
-    - iputils-clockdiff
-  visiblename: iputils
-  version: "20250605"
-  origversion: 3:20250605-1
-  status: newest
-  maintainers:
-    - noahm@debian.org
-  categories:
-    - net
 - repo: exherbo
   subrepo: arbor
   srcname: net-misc/iputils
@@ -622,22 +612,6 @@
     - BSD arping? ( GPL-2+ ) clockdiff? ( BSD ) tracepath? ( GPL-2+ )
   categories:
     - net-misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: iputils
-  binnames:
-    - iputils-ping
-    - iputils-tracepath
-    - iputils-arping
-    - iputils-clockdiff
-  visiblename: iputils
-  version: "20250605"
-  origversion: 3:20250605-1
-  status: newest
-  maintainers:
-    - noahm@debian.org
-  categories:
-    - net
 - repo: gentoo
   srcname: net-misc/iputils
   visiblename: net-misc/iputils
@@ -895,6 +869,16 @@
   licenses:
     - GPL-2.0-or-later
     - BSD-3-Clause
+- repo: nix_stable_26_05
+  srcname: unixtools.ping
+  visiblename: iputils
+  version: "20250605"
+  origversion: null
+  status: newest
+  maintainers:
+    - fallback-mnt-nix@repology
+  categories:
+    - unixtools
 - repo: nix_stable_26_11
   srcname: unixtools.ping
   visiblename: iputils
@@ -920,31 +904,6 @@
   licenses:
     - GPL-2.0-or-later
     - BSD-3-Clause
-- repo: nix_unstable
-  srcname: iputils
-  visiblename: iputils
-  version: "20250605"
-  origversion: null
-  status: newest
-  summary: Set of small useful utilities for Linux networking
-  maintainers:
-    - nix@mdaniels.me
-  licenses:
-    - GPL-2.0-or-later
-    - BSD-3-Clause
-- repo: nix_unstable
-  srcname: unixtools.ping
-  visiblename: iputils
-  version: "20250605"
-  origversion: null
-  status: newest
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - GPL-2.0-or-later
-    - BSD-3-Clause
-  categories:
-    - unixtools
 - repo: openkylin_3_0
   subrepo: huanghe/main
   srcname: iputils
@@ -961,6 +920,31 @@
     - ubuntu-devel-discuss@lists.ubuntu.com
   categories:
     - net
+- repo: nix_unstable
+  srcname: iputils
+  visiblename: iputils
+  version: "20250605"
+  origversion: null
+  status: newest
+  summary: Set of small useful utilities for Linux networking
+  maintainers:
+    - nix@mdaniels.me
+  licenses:
+    - GPL-2.0-or-later
+    - BSD-3-Clause
+- repo: nix_unstable
+  srcname: unixtools.ping
+  visiblename: iputils
+  version: "20250605"
+  origversion: null
+  status: newest
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - GPL-2.0-or-later
+    - BSD-3-Clause
+  categories:
+    - unixtools
 - repo: openkylin_3_0
   subrepo: huanghe-proposed/main
   srcname: iputils
@@ -1041,12 +1025,38 @@
     - BSD-3-Clause AND GPL-2.0-or-later
   categories:
     - Productivity/Networking/Other
+- repo: termux
+  srcname: tracepath
+  binname: tracepath
+  visiblename: tracepath
+  version: "20250605"
+  origversion: null
+  status: newest
+  summary: Tool to trace the network path to a remote host
+  maintainers:
+    - termux@github
 - repo: pld
   srcname: iputils
   visiblename: iputils
   version: "20250605"
   origversion: 20250605-2
   status: newest
+- repo: raspbian_testing
+  subrepo: main
+  srcname: iputils
+  binnames:
+    - iputils-ping
+    - iputils-tracepath
+    - iputils-arping
+    - iputils-clockdiff
+  visiblename: iputils
+  version: "20250605"
+  origversion: 3:20250605-1
+  status: newest
+  maintainers:
+    - noahm@debian.org
+  categories:
+    - net
 - repo: rosa_13
   subrepo: main/release
   srcname: iputils
@@ -1150,16 +1160,6 @@
     - BSD
   categories:
     - base/system
-- repo: termux
-  srcname: tracepath
-  binname: tracepath
-  visiblename: tracepath
-  version: "20250605"
-  origversion: null
-  status: newest
-  summary: Tool to trace the network path to a remote host
-  maintainers:
-    - termux@github
 - repo: ubuntu_26_04
   subrepo: resolute/main
   srcname: iputils
@@ -1235,16 +1235,35 @@
   licenses:
     - BSD-3-Clause
     - GPL-2.0-or-later
-- repo: almalinux_8
-  subrepo: BaseOS
+- repo: pclinuxos
   srcname: iputils
   visiblename: iputils
-  version: "20180629"
-  origversion: 20180629-11.el8
+  version: "20101006"
+  origversion: 20101006-1pclos2011
   status: outdated
   summary: Network monitoring tools including ping
-  maintainers:
-    - packager@almalinux.org
+  categories:
+    - System/Base
+  vulnerable: true
+- repo: amazon_2
+  srcname: iputils
+  visiblename: iputils
+  version: "20160308"
+  origversion: 20160308-10.amzn2.0.2
+  status: legacy
+  summary: Network monitoring tools including ping
+  licenses:
+    - BSD and GPLv2+
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: amazon_2
+  srcname: iputils
+  visiblename: iputils
+  version: "20160308"
+  origversion: 20160308-10.amzn2
+  status: legacy
+  summary: Network monitoring tools including ping
   licenses:
     - BSD and GPLv2+
   categories:
@@ -1263,6 +1282,30 @@
     - djt@hxx.in
   licenses:
     - BSD-3-Clause AND GPL-2.0-or-later
+  vulnerable: true
+- repo: amazon_2
+  srcname: iputils
+  visiblename: iputils
+  version: "20180629"
+  origversion: 20180629-10.amzn2
+  status: outdated
+  summary: Network monitoring tools including ping
+  licenses:
+    - BSD and GPLv2+
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: amazon_2
+  srcname: iputils
+  visiblename: iputils
+  version: "20180629"
+  origversion: 20180629-11.amzn2.1.20160308
+  status: outdated
+  summary: Network monitoring tools including ping
+  licenses:
+    - BSD and GPLv2+
+  categories:
+    - System Environment/Daemons
   vulnerable: true
 - repo: adelie_current
   subrepo: user
@@ -1319,6 +1362,21 @@
     - djt@hxx.in
   licenses:
     - BSD-3-Clause AND GPL-2.0-or-later
+  vulnerable: true
+- repo: almalinux_8
+  subrepo: BaseOS
+  srcname: iputils
+  visiblename: iputils
+  version: "20180629"
+  origversion: 20180629-11.el8
+  status: outdated
+  summary: Network monitoring tools including ping
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - BSD and GPLv2+
+  categories:
+    - System Environment/Daemons
   vulnerable: true
 - repo: almalinux_9
   subrepo: BaseOS
@@ -1465,21 +1523,6 @@
     - ncopa@alpinelinux.org
   licenses:
     - BSD-3-Clause AND GPL-2.0-or-later
-  vulnerable: true
-- repo: apertis_v2023
-  subrepo: v2023/development
-  srcname: iputils
-  binnames:
-    - iputils-ping
-    - iputils-tracepath
-    - iputils-arping
-    - iputils-clockdiff
-  visiblename: iputils
-  version: "20210202"
-  origversion: 3:20210202-1apertis1
-  status: outdated
-  maintainers:
-    - noahm@debian.org
   vulnerable: true
 - repo: alpine_3_19
   subrepo: main
@@ -1718,53 +1761,20 @@
   categories:
     - System Environment/Daemons
   vulnerable: true
-- repo: amazon_2
+- repo: apertis_v2023
+  subrepo: v2023/development
   srcname: iputils
+  binnames:
+    - iputils-ping
+    - iputils-tracepath
+    - iputils-arping
+    - iputils-clockdiff
   visiblename: iputils
-  version: "20160308"
-  origversion: 20160308-10.amzn2.0.2
-  status: legacy
-  summary: Network monitoring tools including ping
-  licenses:
-    - BSD and GPLv2+
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: amazon_2
-  srcname: iputils
-  visiblename: iputils
-  version: "20160308"
-  origversion: 20160308-10.amzn2
-  status: legacy
-  summary: Network monitoring tools including ping
-  licenses:
-    - BSD and GPLv2+
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: amazon_2
-  srcname: iputils
-  visiblename: iputils
-  version: "20180629"
-  origversion: 20180629-10.amzn2
+  version: "20210202"
+  origversion: 3:20210202-1apertis1
   status: outdated
-  summary: Network monitoring tools including ping
-  licenses:
-    - BSD and GPLv2+
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: amazon_2
-  srcname: iputils
-  visiblename: iputils
-  version: "20180629"
-  origversion: 20180629-11.amzn2.1.20160308
-  status: outdated
-  summary: Network monitoring tools including ping
-  licenses:
-    - BSD and GPLv2+
-  categories:
-    - System Environment/Daemons
+  maintainers:
+    - noahm@debian.org
   vulnerable: true
 - repo: apertis_v2024
   subrepo: v2024/development
@@ -1838,6 +1848,18 @@
     - BSD and GPLv2+
   categories:
     - System Environment/Daemons
+  vulnerable: true
+- repo: openeuler_20_03_lts_sp3
+  srcname: iputils
+  visiblename: iputils
+  version: "20190709"
+  origversion: 20190709-7.oe1
+  status: outdated
+  summary: Network monitoring tools including ping
+  licenses:
+    - BSD and GPLv2+
+  categories:
+    - Unspecified
   vulnerable: true
 - repo: centos_8
   subrepo: BaseOS
@@ -2009,19 +2031,6 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: nix_stable_24_11
-  srcname: iputils
-  visiblename: iputils
-  version: "20240905"
-  origversion: null
-  status: outdated
-  summary: Set of small useful utilities for Linux networking
-  maintainers:
-    - dev.primeos@gmail.com
-  licenses:
-    - GPL-2.0-or-later
-    - BSD-3-Clause
-  vulnerable: true
 - repo: centos_stream_9
   subrepo: BaseOS
   srcname: iputils
@@ -2079,32 +2088,6 @@
     - BSD-4-Clause-UC AND GPL-2.0-or-later
   categories:
     - Unspecified
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: baseos
-  srcname: iputils
-  visiblename: iputils
-  version: "20180629"
-  origversion: 20180629-9.el8
-  status: outdated
-  summary: Network monitoring tools including ping
-  licenses:
-    - BSD and GPLv2+
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: opensuse_leap_15_5
-  subrepo: updates/sle
-  srcname: iputils
-  visiblename: iputils
-  version: "20221126"
-  origversion: 20221126-150500.3.5.3
-  status: outdated
-  summary: IPv4 and IPv6 Networking Utilities
-  licenses:
-    - BSD-3-Clause AND GPL-2.0-or-later
-  categories:
-    - Productivity/Networking/Other
   vulnerable: true
 - repo: centos_stream_10
   subrepo: BaseOS
@@ -2340,6 +2323,19 @@
   categories:
     - System Environment/Daemons
   vulnerable: true
+- repo: eurolinux_8
+  subrepo: baseos
+  srcname: iputils
+  visiblename: iputils
+  version: "20180629"
+  origversion: 20180629-9.el8
+  status: outdated
+  summary: Network monitoring tools including ping
+  licenses:
+    - BSD and GPLv2+
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
 - repo: eurolinux_9
   subrepo: baseos
   srcname: iputils
@@ -2509,6 +2505,23 @@
   categories:
     - net-misc
   vulnerable: true
+- repo: openkylin_2_0_bedrock
+  subrepo: nile.bedrock-proposed/main
+  srcname: iputils
+  binnames:
+    - iputils-ping
+    - iputils-tracepath
+    - iputils-arping
+    - iputils-clockdiff
+  visiblename: iputils
+  version: "20190709"
+  origversion: 3:20190709-ok1.1
+  status: outdated
+  maintainers:
+    - noahm@debian.org
+  categories:
+    - net
+  vulnerable: true
 - repo: nix_stable_24_05
   srcname: iputils
   visiblename: iputils
@@ -2523,17 +2536,18 @@
     - GPL-2.0-or-later
     - BSD-3-Clause
   vulnerable: true
-- repo: openeuler_20_03_lts_sp3
+- repo: nix_stable_24_11
   srcname: iputils
   visiblename: iputils
-  version: "20190709"
-  origversion: 20190709-7.oe1
+  version: "20240905"
+  origversion: null
   status: outdated
-  summary: Network monitoring tools including ping
+  summary: Set of small useful utilities for Linux networking
+  maintainers:
+    - dev.primeos@gmail.com
   licenses:
-    - BSD and GPLv2+
-  categories:
-    - Unspecified
+    - GPL-2.0-or-later
+    - BSD-3-Clause
   vulnerable: true
 - repo: openeuler_20_03_lts_sp4
   srcname: iputils
@@ -2717,23 +2731,6 @@
   categories:
     - net
   vulnerable: true
-- repo: openkylin_2_0_bedrock
-  subrepo: nile.bedrock-proposed/main
-  srcname: iputils
-  binnames:
-    - iputils-ping
-    - iputils-tracepath
-    - iputils-arping
-    - iputils-clockdiff
-  visiblename: iputils
-  version: "20190709"
-  origversion: 3:20190709-ok1.1
-  status: outdated
-  maintainers:
-    - noahm@debian.org
-  categories:
-    - net
-  vulnerable: true
 - repo: openmandriva_6_0
   subrepo: main/release
   srcname: iputils
@@ -2791,22 +2788,18 @@
   categories:
     - System/Base
   vulnerable: true
-- repo: raspbian_stable
-  subrepo: main
+- repo: opensuse_leap_15_5
+  subrepo: updates/sle
   srcname: iputils
-  binnames:
-    - iputils-ping
-    - iputils-tracepath
-    - iputils-arping
-    - iputils-clockdiff
   visiblename: iputils
-  version: "20240905"
-  origversion: 3:20240905-3
+  version: "20221126"
+  origversion: 20221126-150500.3.5.3
   status: outdated
-  maintainers:
-    - noahm@debian.org
+  summary: IPv4 and IPv6 Networking Utilities
+  licenses:
+    - BSD-3-Clause AND GPL-2.0-or-later
   categories:
-    - net
+    - Productivity/Networking/Other
   vulnerable: true
 - repo: opensuse_leap_15_5
   subrepo: updates/sle
@@ -3054,16 +3047,6 @@
   categories:
     - net
   vulnerable: true
-- repo: pclinuxos
-  srcname: iputils
-  visiblename: iputils
-  version: "20101006"
-  origversion: 20101006-1pclos2011
-  status: outdated
-  summary: Network monitoring tools including ping
-  categories:
-    - System/Base
-  vulnerable: true
 - repo: pisi_main
   subrepo: main
   srcname: network/misc/iputils
@@ -3133,6 +3116,23 @@
   visiblename: iputils
   version: "20221126"
   origversion: 3:20221126-1+deb12u1
+  status: outdated
+  maintainers:
+    - noahm@debian.org
+  categories:
+    - net
+  vulnerable: true
+- repo: raspbian_stable
+  subrepo: main
+  srcname: iputils
+  binnames:
+    - iputils-ping
+    - iputils-tracepath
+    - iputils-arping
+    - iputils-clockdiff
+  visiblename: iputils
+  version: "20240905"
+  origversion: 3:20240905-3
   status: outdated
   maintainers:
     - noahm@debian.org
@@ -3286,23 +3286,6 @@
     - net
   vulnerable: true
 - repo: ubuntu_18_04
-  subrepo: bionic-updates/main
-  srcname: iputils
-  binnames:
-    - iputils-ping
-    - iputils-tracepath
-    - iputils-arping
-    - iputils-clockdiff
-  visiblename: iputils
-  version: "20161105"
-  origversion: 3:20161105-1ubuntu3
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - net
-  vulnerable: true
-- repo: ubuntu_18_04
   subrepo: bionic/main
   srcname: iputils
   binnames:
@@ -3313,6 +3296,23 @@
   visiblename: iputils
   version: "20161105"
   origversion: 3:20161105-1ubuntu2
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - net
+  vulnerable: true
+- repo: ubuntu_18_04
+  subrepo: bionic-updates/main
+  srcname: iputils
+  binnames:
+    - iputils-ping
+    - iputils-tracepath
+    - iputils-arping
+    - iputils-clockdiff
+  visiblename: iputils
+  version: "20161105"
+  origversion: 3:20161105-1ubuntu3
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
