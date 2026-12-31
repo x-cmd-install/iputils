@@ -26,12 +26,12 @@ Total: **9,801** lines of code across **47** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.3 / 10**
+Overall score: **5 / 10**
 
 Lowest-scoring checks:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Code-Review** (0/10) — Found 1/24 approved changesets -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-31 | 0 | 0 | 2 | 0 | 0 | 5 |
-| 90d | 2026-10-01 | 0 | 0 | 9 | 0 | 1 | 7 |
-| last180d | 2026-07-03 | 0 | 1 | 12 | 1 | 3 | 35 |
-| 360d | 2026-01-04 | 0 | 1 | 16 | 1 | 6 | 54 |
-| last720d | 2025-01-09 | 2 | 6 | 19 | 7 | 15 | 111 |
+| 30d | 2026-12-01 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-11-01 | 0 | 0 | 2 | 0 | 0 | 5 |
+| 90d | 2026-10-02 | 0 | 0 | 9 | 0 | 1 | 7 |
+| last180d | 2026-07-04 | 0 | 1 | 12 | 1 | 3 | 35 |
+| 360d | 2026-01-05 | 0 | 1 | 16 | 1 | 6 | 54 |
+| last720d | 2025-01-10 | 2 | 6 | 19 | 7 | 15 | 111 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for iputils lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:49:30Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:49:35Z._
